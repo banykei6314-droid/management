@@ -1,0 +1,8 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local-only secrets or sensitive files (opt-in per file/folder as needed)
+*.local.md
+.env

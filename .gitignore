@@ -6,3 +6,18 @@ Thumbs.db
 # Local-only secrets or sensitive files (opt-in per file/folder as needed)
 *.local.md
 .env
+
+# CFO実データ（公開リポジトリのため金額・取引先・契約原本はGit管理外）
+# README.md のみ追跡し、実ファイルはローカルに置く
+社員/CFO/財務/**
+!社員/CFO/財務/README.md
+社員/CFO/請求書/**
+!社員/CFO/請求書/README.md
+社員/CFO/契約書/**
+!社員/CFO/契約書/README.md
+
+# ChatGPT raw export（容量大・個人情報あり。索引のみGit管理）
+共通知識/04_会話ログ/ChatGPT_エクスポート_*/原本/
+共通知識/04_会話ログ/ChatGPT_エクスポート_*/conversations/
+共通知識/04_会話ログ/ChatGPT_エクスポート_*/添付ファイル/
+共通知識/04_会話ログ/ChatGPT_エクスポート_*/会話一覧.md
